@@ -6,12 +6,12 @@ meta:
   modified: 1765696280747
   description: ""
 collection:
-  - url: "{{base_url}}/health"
+  - url: "{{base_url}}/user/health"
     name: health
     meta:
       id: req_94e82a42e6554488b960a2c110f16293
       created: 1765696047872
-      modified: 1765696110571
+      modified: 1765710366065
       isPrivate: false
       description: ""
       sortKey: -1765696047872
@@ -19,6 +19,40 @@ collection:
     headers:
       - name: User-Agent
         value: insomnia/12.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "{{base_url}}/user/payments/history"
+    name: Payment History
+    meta:
+      id: req_8cffcb5fe4014722b36b8aaa2611757e
+      created: 1765696974111
+      modified: 1765714381634
+      isPrivate: false
+      description: ""
+      sortKey: -1765696974111
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"tin":"0054776881",
+          "limit": 2,
+        	"nextCursor": "eyJwIjoxNzIwMzg2MDAwMDAwLCJzIjo2NjczMn0="
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.0.0
+    authentication:
+      type: bearer
+      token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyNjg1MDM4MDE4NDUxOTQzNTQxMDExMTQ2MjQ5MzE5ODExNTAiLCJyb2xlIjoidXNlciIsImlhdCI6MTc2MzEyOTc1MSwiZXhwIjoxNzcxNjYwMDAwfQ.mpUeiO_w6c_YepDbsOqvGIw6paRSJmKGGv69ecJI2A4
     settings:
       renderRequestBody: true
       encodeUrl: true

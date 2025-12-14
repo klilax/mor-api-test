@@ -10,7 +10,8 @@ environments:
   meta:
     id: env_5a45fd62b0bf3cd4bc0a276ae81c8fa37cf24326
     created: 1765695872413
-    modified: 1765696012622
+    modified: 1765697923049
     isPrivate: false
   data:
-    base_url: http://localhost:3001/user
+    base_url: http://localhost:3001
+    sigtas_url: http://localhost:3004/api

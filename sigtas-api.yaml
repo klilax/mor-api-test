@@ -1,0 +1,95 @@
+type: collection.insomnia.rest/5.0
+name: sigtas-api
+meta:
+  id: wrk_871c14da18784218875b94e968f8530d
+  created: 1765697715397
+  modified: 1765697715397
+  description: ""
+collection:
+  - url: "{{ _.sigtas_url }}/health"
+    name: health
+    meta:
+      id: req_da51286e0e19438f9115af47bd37b1c4
+      created: 1765697803393
+      modified: 1765697894882
+      isPrivate: false
+      description: ""
+      sortKey: -1765697803393
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: "{{ _.sigtas_url }}/payments/history"
+    name: Payment History
+    meta:
+      id: req_ce2b4b81e09c467a9c6fd9f01816d12b
+      created: 1765697959278
+      modified: 1765709778601
+      isPrivate: false
+      description: ""
+      sortKey: -1765697959278
+    method: GET
+    parameters:
+      - id: pair_abb539c64fc74d04897263ac50415c9b
+        name: tin
+        value: "0054776881"
+        description: ""
+        disabled: false
+      - id: pair_5162e1ae23cb4d30bfafabfb44072912
+        name: limit
+        value: "2"
+        description: ""
+        disabled: false
+      - id: pair_95b0063d2e494f63b6a959dcdbebab72
+        name: taxTypeNo
+        value: "15"
+        description: ""
+        disabled: false
+      - id: pair_ef7fabc9edf647f0964cbbae088c9652
+        name: nextCursor
+        value: eyJwIjoxNzM2MjgzNjAwMDAwLCJzIjo2Njc0MH0=
+        description: ""
+        disabled: false
+      - id: pair_e7891825ca85495bb4e549cb2e185265
+        name: previousCursor
+        value: eyJwIjoxNzMxMjcyNDAwMDAwLCJzIjo2NjczMX0=
+        description: ""
+        disabled: true
+    headers:
+      - name: User-Agent
+        value: insomnia/12.0.0
+    authentication:
+      type: apikey
+      disabled: false
+      key: x-api-key
+      value: sC7izGMg+kjoMzI3HnqfwJfiIrIrNHJVLszpkK6I5as=
+      addTo: header
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_21ce418212d6b7da14d2c45fcadd941a72fcc5d6
+    created: 1765697715403
+    modified: 1765697715403
+environments:
+  name: Base Environment
+  meta:
+    id: env_21ce418212d6b7da14d2c45fcadd941a72fcc5d6
+    created: 1765697715401
+    modified: 1765697715401
+    isPrivate: false
