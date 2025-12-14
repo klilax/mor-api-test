@@ -1,0 +1,42 @@
+type: collection.insomnia.rest/5.0
+name: user-service
+meta:
+  id: wrk_adb63a2997fc4a06903562c81100bc2c
+  created: 1765696047863
+  modified: 1765696280747
+  description: ""
+collection:
+  - url: "{{base_url}}/health"
+    name: health
+    meta:
+      id: req_94e82a42e6554488b960a2c110f16293
+      created: 1765696047872
+      modified: 1765696110571
+      isPrivate: false
+      description: ""
+      sortKey: -1765696047872
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.0.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_5fe355d6234f387a2f4a1661893bfa3de88b87e8
+    created: 1765696047869
+    modified: 1765696047869
+environments:
+  name: Base Environment
+  meta:
+    id: env_5fe355d6234f387a2f4a1661893bfa3de88b87e8
+    created: 1765696047867
+    modified: 1765696047867
+    isPrivate: false

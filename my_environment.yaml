@@ -1,0 +1,16 @@
+type: environment.insomnia.rest/5.0
+name: env
+meta:
+  id: wrk_607a6ac2d34f46678799089843d454ce
+  created: 1765695872408
+  modified: 1765695872408
+  description: ""
+environments:
+  name: Base Environment
+  meta:
+    id: env_5a45fd62b0bf3cd4bc0a276ae81c8fa37cf24326
+    created: 1765695872413
+    modified: 1765696012622
+    isPrivate: false
+  data:
+    base_url: http://localhost:3001/user
